@@ -17,8 +17,11 @@
 * [Gopthic Quarter](https://www.tripadvisor.com/Attraction_Review-g187497-d190162-Reviews-Gothic_Quarter_Barri_Gotic-Barcelona_Catalonia.html)
 * [Palau de la Musica](https://www.tripadvisor.com/Attraction_Review-g187497-d190824-Reviews-Palau_de_la_Musica_Orfeo_Catala-Barcelona_Catalonia.html)
 * [Parc de la Ciutadella](https://www.tripadvisor.com/Attraction_Review-g187497-d240504-Reviews-El_Desconsol-Barcelona_Catalonia.html)
-* [Cosmocaixa](https://cosmocaixa.org/es/) - Fantastic kids museum (think exploratorium)
 * [Recinte Modernista San Pau](https://santpaubarcelona.org/en/) - Beautiful space
+
+## With kids
+* [Tibidabo](https://tibidabo.cat/en)
+* [Cosmocaixa](https://cosmocaixa.org/es/) - Fantastic kids museum (think exploratorium)
 
 ## Day trips from Barcelona
 * Calella de Palafrugell - beautiful village in Costa Brava. You can get there by bus (1.5hs). Stayed at Hotel Garbí - want to go back for more time.
